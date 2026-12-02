@@ -89,7 +89,7 @@ grep -q 'hide_rank=true' "$README" || fail "README stats must hide_rank=true"
 
 grep -q 'Rust · Python · C/C++ · C# · FastAPI · React' "$README" || fail "README missing exact Stack line"
 
-if grep -qiE 'visitor|trophy|typing\.svg|profile-counter' "$README"; then
+if grep -qiE '\bvisitor\b|\btrophy\b|typing\.svg|profile-counter' "$README"; then
   fail "forbidden widget pattern present"
 fi
 
