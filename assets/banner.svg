@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Geexy — cybersecurity · systems · deep space">
+  <defs>
+    <linearGradient id="void" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="100%" stop-color="#12182A"/>
+    </linearGradient>
+    <radialGradient id="disk" cx="62%" cy="48%" r="38%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.55"/>
+      <stop offset="35%" stop-color="#A78BFA" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#12182A" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hole" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="70%" stop-color="#0B0E14"/>
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#void)"/>
+
+  <!-- muted starfield -->
+  <g fill="#E5E7EB" opacity="0.55">
+    <circle cx="80" cy="40" r="1.2"/>
+    <circle cx="160" cy="90" r="0.8"/>
+    <circle cx="240" cy="30" r="1"/>
+    <circle cx="320" cy="120" r="0.7"/>
+    <circle cx="420" cy="55" r="1.1"/>
+    <circle cx="520" cy="25" r="0.6"/>
+    <circle cx="610" cy="100" r="0.9"/>
+    <circle cx="700" cy="45" r="1.2"/>
+    <circle cx="780" cy="130" r="0.7"/>
+    <circle cx="860" cy="35" r="1"/>
+    <circle cx="940" cy="80" r="0.8"/>
+    <circle cx="1020" cy="50" r="1.1"/>
+    <circle cx="1100" cy="110" r="0.7"/>
+    <circle cx="1150" cy="70" r="0.9"/>
+    <circle cx="200" cy="200" r="0.7"/>
+    <circle cx="480" cy="220" r="0.8"/>
+    <circle cx="900" cy="210" r="0.6"/>
+    <circle cx="1050" cy="250" r="0.9"/>
+  </g>
+
+  <!-- accretion / event-horizon motif (right side) -->
+  <ellipse cx="900" cy="180" rx="210" ry="78" fill="url(#disk)" transform="rotate(-18 900 180)"/>
+  <ellipse cx="900" cy="180" rx="150" ry="42" fill="none" stroke="#7DD3FC" stroke-opacity="0.35" stroke-width="1.5" transform="rotate(-18 900 180)"/>
+  <ellipse cx="900" cy="180" rx="110" ry="28" fill="none" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="1.2" transform="rotate(-18 900 180)"/>
+  <circle cx="900" cy="180" r="36" fill="url(#hole)"/>
+  <circle cx="900" cy="180" r="36" fill="none" stroke="#7DD3FC" stroke-opacity="0.25" stroke-width="2"/>
+
+  <!-- brand -->
+  <text x="72" y="168" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="72" font-weight="700" fill="#F9FAFB" letter-spacing="1.5">Geexy</text>
+  <text x="76" y="214" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="500" fill="#9CA3AF" letter-spacing="2.5">cybersecurity · systems · deep space</text>
+</svg>
