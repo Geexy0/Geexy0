@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Geexy — cybersecurity · systems · deep space">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Geexy — cybersecurity · systems">
   <defs>
     <linearGradient id="void" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0B0E14"/>
@@ -50,5 +50,5 @@
 
   <!-- brand -->
   <text x="72" y="168" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="72" font-weight="700" fill="#F9FAFB" letter-spacing="1.5">Geexy</text>
-  <text x="76" y="214" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="500" fill="#9CA3AF" letter-spacing="2.5">cybersecurity · systems · deep space</text>
+  <text x="76" y="214" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="500" fill="#9CA3AF" letter-spacing="2.5">cybersecurity · systems</text>
 </svg>

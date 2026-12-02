@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Geexy — cybersecurity · systems · deep space" width="100%" />
+  <img src="assets/banner.svg" alt="Geexy — cybersecurity · systems" width="100%" />
 </div>
 
 ## About
@@ -17,8 +17,8 @@ Security engineer who builds supervised offensive tooling and RF/OSINT systems. 
 ## Telemetry
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Geexy0&show_icons=true&theme=transparent&hide_rank=true&bg_color=00000000&title_color=7DD3FC&icon_color=A78BFA&text_color=E5E7EB&border_color=12182A" alt="Geexy0 GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Geexy0&layout=compact&theme=transparent&hide_rank=true&bg_color=00000000&title_color=7DD3FC&text_color=E5E7EB&border_color=12182A" alt="Geexy0 top languages" />
+  <img src="assets/stats.svg" alt="Geexy0 GitHub stats" />
+  <img src="assets/top-langs.svg" alt="Geexy0 top languages" />
 </p>
 
 ## Stack

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="195" viewBox="0 0 300 195" role="img" aria-label="Geexy0 top languages">
+  <rect width="300" height="195" rx="8" fill="#0B0E14" stroke="#12182A" stroke-width="2"/>
+  <text x="24" y="36" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700" fill="#7DD3FC">Top Languages</text>
+
+  <!-- Python 60% -->
+  <text x="24" y="68" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#E5E7EB">Python</text>
+  <text x="276" y="68" text-anchor="end" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#9CA3AF">60%</text>
+  <rect x="24" y="76" width="252" height="8" rx="4" fill="#12182A"/>
+  <rect x="24" y="76" width="151" height="8" rx="4" fill="#3572A5"/>
+
+  <!-- Java 20% -->
+  <text x="24" y="108" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#E5E7EB">Java</text>
+  <text x="276" y="108" text-anchor="end" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#9CA3AF">20%</text>
+  <rect x="24" y="116" width="252" height="8" rx="4" fill="#12182A"/>
+  <rect x="24" y="116" width="50" height="8" rx="4" fill="#b07219"/>
+
+  <!-- Shell 20% -->
+  <text x="24" y="148" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#E5E7EB">Shell</text>
+  <text x="276" y="148" text-anchor="end" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#9CA3AF">20%</text>
+  <rect x="24" y="156" width="252" height="8" rx="4" fill="#12182A"/>
+  <rect x="24" y="156" width="50" height="8" rx="4" fill="#89e051"/>
+</svg>

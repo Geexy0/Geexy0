@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="195" viewBox="0 0 420 195" role="img" aria-label="Geexy0 GitHub stats">
+  <rect width="420" height="195" rx="8" fill="#0B0E14" stroke="#12182A" stroke-width="2"/>
+  <text x="24" y="36" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700" fill="#7DD3FC">Geexy0's Stats</text>
+  <g font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">
+    <text x="24" y="72" fill="#9CA3AF">Total Stars</text>
+    <text x="396" y="72" text-anchor="end" font-weight="600" fill="#E5E7EB">4</text>
+    <line x1="24" y1="82" x2="396" y2="82" stroke="#12182A" stroke-width="1"/>
+
+    <text x="24" y="108" fill="#9CA3AF">Public Repos</text>
+    <text x="396" y="108" text-anchor="end" font-weight="600" fill="#E5E7EB">5</text>
+    <line x1="24" y1="118" x2="396" y2="118" stroke="#12182A" stroke-width="1"/>
+
+    <text x="24" y="144" fill="#9CA3AF">Contributions</text>
+    <text x="396" y="144" text-anchor="end" font-weight="600" fill="#E5E7EB">361</text>
+    <line x1="24" y1="154" x2="396" y2="154" stroke="#12182A" stroke-width="1"/>
+
+    <text x="24" y="180" fill="#9CA3AF">Followers</text>
+    <text x="396" y="180" text-anchor="end" font-weight="600" fill="#E5E7EB">7</text>
+  </g>
+</svg>

@@ -13,7 +13,10 @@ README="$ROOT/README.md"
 grep -q '#0B0E14' "$BANNER" || fail "banner missing void color #0B0E14"
 grep -q '#12182A' "$BANNER" || fail "banner missing navy #12182A"
 grep -q '>Geexy<' "$BANNER" || fail "banner missing Geexy wordmark"
-grep -q 'cybersecurity · systems · deep space' "$BANNER" || fail "banner missing subtitle"
+grep -q 'cybersecurity · systems' "$BANNER" || fail "banner missing subtitle"
+if grep -q 'deep space' "$BANNER"; then
+  fail "banner still contains deep space"
+fi
 
 grep -q 'assets/banner.svg' "$README" || fail "README does not reference banner.svg"
 grep -q '## About' "$README" || fail "README missing ## About"
@@ -34,9 +37,13 @@ if grep -Eq 'github.com/Geexy0/(Blazar|genesis)' "$README"; then
   fail "README must not link private Blazar/genesis"
 fi
 
-grep -q 'github-readme-stats.vercel.app/api?username=Geexy0' "$README" || fail "README missing stats widget"
-grep -q 'top-langs' "$README" || fail "README missing top-langs widget"
-grep -q 'hide_rank=true' "$README" || fail "README stats must hide_rank=true"
+grep -q 'assets/stats.svg' "$README" || fail "README missing committed stats.svg"
+grep -q 'assets/top-langs.svg' "$README" || fail "README missing committed top-langs.svg"
+[[ -f "$ROOT/assets/stats.svg" ]] || fail "missing assets/stats.svg"
+[[ -f "$ROOT/assets/top-langs.svg" ]] || fail "missing assets/top-langs.svg"
+if grep -Eq 'github-readme-stats|vercel\.app/api' "$README"; then
+  fail "README must not use flaky remote stats hosts"
+fi
 
 grep -q 'Rust · Python · C/C++ · C# · FastAPI · React' "$README" || fail "README missing exact Stack line"
 
