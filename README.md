@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Geexy — cybersecurity · systems" width="100%" />
+  <img src="assets/banner.svg?v=2" alt="Geexy — cybersecurity · systems" width="100%" />
 </div>
 
 ## About
